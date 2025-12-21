@@ -1,0 +1,32 @@
+# Build artifacts
+zig-out/
+zig-cache/
+.zig-cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# VitePress build output
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+
+# Lock files (let Bun generate fresh)
+package-lock.json
+bun.lockb
+
+# Test artifacts
+*.log
+coverage/
+
+# Editor backups
+*~
+*.swp
+*.swo

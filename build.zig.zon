@@ -1,0 +1,14 @@
+.{
+    .name = .updater,
+    .version = "0.0.1",
+    .fingerprint = 0x324f23a67c4f634c,
+    .minimum_zig_version = "0.15.0",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "README.md",
+        "LICENSE",
+    },
+    .dependencies = .{},
+}
