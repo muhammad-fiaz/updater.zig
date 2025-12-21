@@ -61,7 +61,7 @@ pub fn main() !void {
 ## Installation
 
 ```bash
-zig fetch --save https://github.com/muhammad-fiaz/updater.zig/archive/refs/tags/v0.1.0.tar.gz
+zig fetch --save https://github.com/muhammad-fiaz/updater.zig/archive/refs/tags/0.0.1.tar.gz
 ```
 
 ## Requirements

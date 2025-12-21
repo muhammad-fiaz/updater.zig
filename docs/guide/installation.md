@@ -10,7 +10,7 @@
 The easiest way to install updater.zig is using Zig's built-in package manager:
 
 ```bash
-zig fetch --save https://github.com/muhammad-fiaz/updater.zig/archive/refs/tags/v0.1.0.tar.gz
+zig fetch --save https://github.com/muhammad-fiaz/updater.zig/archive/refs/tags/0.0.1.tar.gz
 ```
 
 This automatically adds the dependency to your `build.zig.zon`.
@@ -54,7 +54,7 @@ If you prefer manual installation, add to `build.zig.zon`:
 ```zig
 .dependencies = .{
     .updater = .{
-        .url = "https://github.com/muhammad-fiaz/updater.zig/archive/refs/tags/v0.1.0.tar.gz",
+        .url = "https://github.com/muhammad-fiaz/updater.zig/archive/refs/tags/0.0.1.tar.gz",
         .hash = "YOUR_HASH_HERE",
     },
 },
@@ -63,7 +63,7 @@ If you prefer manual installation, add to `build.zig.zon`:
 Get the hash:
 
 ```bash
-zig fetch --hash https://github.com/muhammad-fiaz/updater.zig/archive/refs/tags/v0.1.0.tar.gz
+zig fetch --hash https://github.com/muhammad-fiaz/updater.zig/archive/refs/tags/0.0.1.tar.gz
 ```
 
 ## Verify Installation
