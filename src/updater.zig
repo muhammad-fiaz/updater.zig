@@ -28,7 +28,7 @@ pub const VersionRelation = version.VersionRelation;
 pub const SemanticVersion = version.SemanticVersion;
 pub const CustomVersion = version.CustomVersion;
 
-pub const VERSION = "0.1.0";
+pub const VERSION = "0.0.1";
 pub const NAME = "updater.zig";
 pub const REPOSITORY = "https://github.com/muhammad-fiaz/updater.zig";
 pub const DOCS_URL = "https://muhammad-fiaz.github.io/updater.zig/";
