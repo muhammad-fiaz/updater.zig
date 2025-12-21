@@ -87,33 +87,30 @@ fn httpGet(
     _ = timeout_ms;
     _ = headers;
 
-    // Parse the URL
     const uri = std.Uri.parse(url) catch return error.InvalidUrl;
 
-    // Create HTTP client
     var client = std.http.Client{ .allocator = allocator };
     defer client.deinit();
 
-    // Use low-level request API for Zig 0.15+
     var req = client.request(.GET, uri, .{}) catch return error.ConnectionFailed;
     defer req.deinit();
 
-    // Send the request (no body for GET) and receive response
     req.sendBodiless() catch return error.ConnectionFailed;
 
-    // Receive headers
     var redirect_buffer: [4096]u8 = undefined;
     var response = req.receiveHead(&redirect_buffer) catch return error.ConnectionFailed;
 
-    // Check status
-    if (response.head.status != .ok) {
-        if (response.head.status == .too_many_requests) {
-            return error.RateLimited;
-        }
-        return error.HttpError;
+    switch (response.head.status) {
+        .ok => {},
+        .bad_request => return error.HttpBadRequest,
+        .unauthorized => return error.HttpUnauthorized,
+        .forbidden => return error.HttpForbidden,
+        .not_found => return error.HttpNotFound,
+        .too_many_requests => return error.HttpRateLimited,
+        .internal_server_error, .bad_gateway, .service_unavailable, .gateway_timeout => return error.HttpServerError,
+        else => return error.HttpError,
     }
 
-    // Read the body
     const reader = response.reader(&.{});
     const body = reader.*.readAlloc(allocator, 1024 * 1024) catch return error.ReadFailed;
     return body;

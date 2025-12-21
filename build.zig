@@ -38,6 +38,7 @@ pub fn build(b: *std.Build) void {
         .{ .name = "custom_provider", .path = "examples/custom_provider.zig" },
         .{ .name = "runtime_check", .path = "examples/runtime_check.zig" },
         .{ .name = "version_compare", .path = "examples/version_compare.zig" },
+        .{ .name = "all_features", .path = "examples/all_features.zig" },
     };
 
     inline for (examples) |example| {
