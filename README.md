@@ -13,14 +13,13 @@
 <img src="https://img.shields.io/badge/platforms-linux%20%7C%20windows%20%7C%20macos-blue" alt="Supported Platforms">
 <a href="https://github.com/muhammad-fiaz/updater.zig/actions/workflows/release.yml"><img src="https://github.com/muhammad-fiaz/updater.zig/actions/workflows/release.yml/badge.svg" alt="Release"></a>
 <a href="https://github.com/muhammad-fiaz/updater.zig/releases/latest"><img src="https://img.shields.io/github/v/release/muhammad-fiaz/updater.zig?label=Latest%20Release&style=flat-square" alt="Latest Release"></a>
-<a href="https://pay.muhammadfiaz.com"><img src="https://img.shields.io/badge/Sponsor-pay.muhammadfiaz.com-ff69b4?style=flat&logo=heart" alt="Sponsor"></a>
-<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/Sponsor-💖-pink?style=social&logo=github" alt="GitHub Sponsors"></a>
 <a href="https://github.com/muhammad-fiaz/updater.zig/releases"><img src="https://img.shields.io/github/downloads/muhammad-fiaz/updater.zig/total?label=Downloads&logo=github" alt="Downloads"></a>
 <a href="https://hits.sh/muhammad-fiaz/updater.zig/"><img src="https://hits.sh/muhammad-fiaz/updater.zig.svg?label=Visitors&extraCount=0&color=green" alt="Repo Visitors"></a>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 <p><em>A production-ready Zig library for automatic update checking with multi-provider support.</em></p>
 
-<b>📚 <a href="https://muhammad-fiaz.github.io/updater.zig/">Documentation</a> |
+<b> <a href="https://muhammad-fiaz.github.io/updater.zig/">Documentation</a> |
 <a href="https://muhammad-fiaz.github.io/updater.zig/api/">API Reference</a> |
 <a href="https://muhammad-fiaz.github.io/updater.zig/guide/getting-started">Quick Start</a> |
 <a href="CONTRIBUTING.md">Contributing</a></b>
@@ -31,36 +30,36 @@
 
 A production-ready, developer-friendly update checker library for Zig applications. Check for updates from GitHub, GitLab, Codeberg, or custom providers with comprehensive version comparison and auto-update capabilities.
 
-**⭐️ If you find `updater.zig` useful, please give it a star! ⭐️**
+** If you find `updater.zig` useful, please give it a star! **
 
 ---
 
 <details>
-<summary><strong>✨ Features of updater.zig</strong> (click to expand)</summary>
+<summary><strong> Features of updater.zig</strong> (click to expand)</summary>
 
 | Feature                        | Description                                                 |
 | ------------------------------ | ----------------------------------------------------------- |
-| 🔄 **Update Checking**         | Check for updates from multiple Git hosting providers       |
-| 🌐 **Multi-Provider Support**  | GitHub, GitLab, Codeberg, and custom providers              |
-| 📊 **Version Comparison**      | SemVer, CalVer, numeric, custom formats with suffix support |
-| 🔧 **Auto-Update**             | Download, install, backup, and rollback functionality       |
-| 💬 **Custom Messages**         | Fully customizable update notifications and prompts         |
-| 🔒 **Checksum Verification**   | SHA256 verification for secure downloads                    |
-| 🏗️ **Build-Time Checks**       | Optional update checks during build process                 |
-| ⏰ **Background Checking**     | Non-blocking periodic update checks                         |
-| 🛡️ **CI-Aware**                | Auto-disables in CI environments                            |
-| 📝 **Detailed Error Messages** | Human-readable errors with suggestions                      |
-| 🖥️ **Cross-Platform**          | Windows, Linux, macOS (32-bit and 64-bit)                   |
-| 📦 **Zero Dependencies**       | Built entirely on the Zig standard library                  |
-| ⚡ **High Performance**        | Efficient HTTP requests with configurable timeouts          |
-| 🔑 **Auth Token Support**      | Private repository access via auth tokens                   |
+| **Update Checking** | Check for updates from multiple Git hosting providers |
+| **Multi-Provider Support** | GitHub, GitLab, Codeberg, and custom providers |
+| **Version Comparison** | SemVer, CalVer, numeric, custom formats with suffix support |
+| **Auto-Update** | Download, install, backup, and rollback functionality |
+| **Custom Messages** | Fully customizable update notifications and prompts |
+| **Checksum Verification** | SHA256 verification for secure downloads |
+| **Build-Time Checks** | Optional update checks during build process |
+| **Background Checking** | Non-blocking periodic update checks |
+| **CI-Aware** | Auto-disables in CI environments |
+| **Detailed Error Messages** | Human-readable errors with suggestions |
+| **Cross-Platform** | Windows, Linux, macOS (32-bit and 64-bit) |
+| **Zero Dependencies** | Built entirely on the Zig standard library |
+| **High Performance** | Efficient HTTP requests with configurable timeouts |
+| **Auth Token Support** | Private repository access via auth tokens |
 
 </details>
 
 ---
 
 <details>
-<summary><strong>📌 Prerequisites & Supported Platforms</strong> (click to expand)</summary>
+<summary><strong> Prerequisites & Supported Platforms</strong> (click to expand)</summary>
 
 <br>
 
@@ -77,26 +76,26 @@ A production-ready, developer-friendly update checker library for Zig applicatio
 
 | Platform         | 32-bit | 64-bit    | ARM                        | Status       |
 | ---------------- | ------ | --------- | -------------------------- | ------------ |
-| **Windows**      | ✅ x86 | ✅ x86_64 | -                          | Full support |
-| **Linux**        | ✅ x86 | ✅ x86_64 | ✅ aarch64                 | Full support |
-| **macOS**        | ✅ x86 | ✅ x86_64 | ✅ aarch64 (Apple Silicon) | Full support |
-| **Freestanding** | ✅ x86 | ✅ x86_64 | ✅ aarch64, arm, riscv64   | Full support |
+| **Windows** | x86 | x86_64 | - | Full support |
+| **Linux** | x86 | x86_64 | aarch64 | Full support |
+| **macOS** | x86 | x86_64 | aarch64 (Apple Silicon) | Full support |
+| **Freestanding** | x86 | x86_64 | aarch64, arm, riscv64 | Full support |
 
 </details>
 
 ---
 
 <details>
-<summary><strong>🌐 Supported Providers</strong> (click to expand)</summary>
+<summary><strong> Supported Providers</strong> (click to expand)</summary>
 
 | Provider               | API          | Auth Support | Rate Limits               |
 | ---------------------- | ------------ | ------------ | ------------------------- |
-| **GitHub**             | REST API v3  | ✅ Token     | 60/hr (5000/hr with auth) |
-| **GitLab**             | REST API v4  | ✅ Token     | Varies by instance        |
-| **Codeberg**           | Gitea API v1 | ✅ Token     | Varies                    |
-| **Self-Hosted Gitea**  | Gitea API v1 | ✅ Token     | Custom                    |
-| **Self-Hosted GitLab** | REST API v4  | ✅ Token     | Custom                    |
-| **Custom**             | User-defined | ✅ Custom    | Custom                    |
+| **GitHub** | REST API v3 | Token | 60/hr (5000/hr with auth) |
+| **GitLab** | REST API v4 | Token | Varies by instance |
+| **Codeberg** | Gitea API v1 | Token | Varies |
+| **Self-Hosted Gitea** | Gitea API v1 | Token | Custom |
+| **Self-Hosted GitLab** | REST API v4 | Token | Custom |
+| **Custom** | User-defined | Custom | Custom |
 
 </details>
 
@@ -118,8 +117,8 @@ Then in your `build.zig`:
 
 ```zig
 const updater_dep = b.dependency("updater", .{
-    .target = target,
-    .optimize = optimize,
+ .target = target,
+ .optimize = optimize,
 });
 exe.root_module.addImport("updater", updater_dep.module("updater"));
 ```
@@ -133,24 +132,24 @@ const std = @import("std");
 const updater = @import("updater");
 
 pub fn main() !void {
-    var gpa = std.heap.GeneralPurposeAllocator(.{}){};
-    defer _ = gpa.deinit();
-    const allocator = gpa.allocator();
+ var gpa = std.heap.GeneralPurposeAllocator(.{}){};
+ defer _ = gpa.deinit();
+ const allocator = gpa.allocator();
 
-    // Simple GitHub update check
-    const result = try updater.checkGitHub(
-        allocator,
-        "muhammad-fiaz",    // owner
-        "updater.zig",      // repo
-        "0.0.1",            // current version
-    );
+ // Simple GitHub update check
+ const result = try updater.checkGitHub(
+ allocator,
+ "muhammad-fiaz", // owner
+ "updater.zig", // repo
+ "0.0.1", // current version
+ );
 
-    if (result.has_update) {
-        std.debug.print("Update available: {s}\n", .{result.latest_version.?});
-        std.debug.print("Download: {s}\n", .{result.release_url.?});
-    } else {
-        std.debug.print("You're running the latest version!\n", .{});
-    }
+ if (result.has_update) {
+ std.debug.print("Update available: {s}\n", .{result.latest_version.?});
+ std.debug.print("Download: {s}\n", .{result.release_url.?});
+ } else {
+ std.debug.print("You're running the latest version!\n", .{});
+ }
 }
 ```
 
@@ -206,21 +205,21 @@ For custom versions with suffixes:
 const updater = @import("updater");
 
 var auto_updater = updater.AutoUpdater.init(allocator, .{
-    .provider = updater.providers.github,
-    .owner = "muhammad-fiaz",
-    .repo = "updater.zig",
-    .current_version = "0.0.1",
-    .auto_update = .{
-        .enabled = true,
-        .auto_download = true,
-        .auto_install = false,
-        .prompt_before_update = true,
-        .backup_current = true,
-        .verify_checksum = true,
-        .install_command = "zig build install",
-        .pre_update_command = "echo Backing up...",
-        .post_update_command = "echo Done!",
-    },
+ .provider = updater.providers.github,
+ .owner = "muhammad-fiaz",
+ .repo = "updater.zig",
+ .current_version = "0.0.1",
+ .auto_update = .{
+ .enabled = true,
+ .auto_download = true,
+ .auto_install = false,
+ .prompt_before_update = true,
+ .backup_current = true,
+ .verify_checksum = true,
+ .install_command = "zig build install",
+ .pre_update_command = "echo Backing up...",
+ .post_update_command = "echo Done!",
+ },
 });
 defer auto_updater.deinit();
 
@@ -252,10 +251,10 @@ const gitea = updater.providers.gitea("https://git.mycompany.com");
 const gitlab = updater.providers.selfHostedGitlab("https://gitlab.internal.com");
 
 const result = try updater.checkForUpdates(allocator, .{
-    .provider = gitea,
-    .owner = "team",
-    .repo = "myproject",
-    .current_version = "1.0.0",
+ .provider = gitea,
+ .owner = "team",
+ .repo = "myproject",
+ .current_version = "1.0.0",
 });
 ```
 
@@ -267,41 +266,41 @@ const result = try updater.checkForUpdates(allocator, .{
 
 ```zig
 const config = updater.UpdateConfig{
-    // Core settings
-    .enabled = true,
-    .provider = updater.providers.github,
-    .owner = "username",
-    .repo = "myproject",
-    .current_version = "1.0.0",
-    .auth_token = null,             // For private repos
-    .timeout_ms = 10000,            // 10 seconds
-    .comparator = updater.version.semantic,
-    .include_prereleases = false,
+ // Core settings
+ .enabled = true,
+ .provider = updater.providers.github,
+ .owner = "username",
+ .repo = "myproject",
+ .current_version = "1.0.0",
+ .auth_token = null, // For private repos
+ .timeout_ms = 10000, // 10 seconds
+ .comparator = updater.version.semantic,
+ .include_prereleases = false,
 
-    // Message customization
-    .messages = .{
-        .show_update_available = true,
-        .show_up_to_date = true,
-        .show_skipped = false,
-        .show_errors = true,
-        .silent = false,
-        .update_available_message = "New version!",
-        .up_to_date_message = "Latest version.",
-        .message_prefix = "[MyApp]",
-        .custom_download_url = "https://example.com/download",
-        .update_command = "zig fetch --save <url>",
-    },
+ // Message customization
+ .messages = .{
+ .show_update_available = true,
+ .show_up_to_date = true,
+ .show_skipped = false,
+ .show_errors = true,
+ .silent = false,
+ .update_available_message = "New version!",
+ .up_to_date_message = "Latest version.",
+ .message_prefix = "[MyApp]",
+ .custom_download_url = "https://example.com/download",
+ .update_command = "zig fetch --save <url>",
+ },
 
-    // Auto-update settings
-    .auto_update = .{
-        .enabled = false,
-        .auto_download = false,
-        .auto_install = false,
-        .prompt_before_update = true,
-        .backup_current = true,
-        .verify_checksum = true,
-        .install_command = "zig build install",
-    },
+ // Auto-update settings
+ .auto_update = .{
+ .enabled = false,
+ .auto_download = false,
+ .auto_install = false,
+ .prompt_before_update = true,
+ .backup_current = true,
+ .verify_checksum = true,
+ .install_command = "zig build install",
+ },
 };
 ```
 
@@ -310,14 +309,14 @@ const config = updater.UpdateConfig{
 ```zig
 var builder = updater.configBuilder();
 const config = try builder
-    .provider(updater.providers.github)
-    .owner("muhammad-fiaz")
-    .repo("updater.zig")
-    .currentVersion("0.0.1")
-    .customMessage("Update available!")
-    .enableAutoUpdate()
-    .silentMode()
-    .build();
+ .provider(updater.providers.github)
+ .owner("muhammad-fiaz")
+ .repo("updater.zig")
+ .currentVersion("0.0.1")
+ .customMessage("Update available!")
+ .enableAutoUpdate()
+ .silentMode()
+ .build();
 ```
 
 ---
@@ -328,11 +327,11 @@ updater.zig provides detailed error information:
 
 ```zig
 const result = updater.checkForUpdates(allocator, config) catch |err| {
-    const info = updater.core.getUpdateErrorInfo(err);
-    std.debug.print("Error: {s}\n", .{info.message});
-    std.debug.print("Details: {s}\n", .{info.details.?});
-    std.debug.print("Suggestion: {s}\n", .{info.suggestion.?});
-    return;
+ const info = updater.core.getUpdateErrorInfo(err);
+ std.debug.print("Error: {s}\n", .{info.message});
+ std.debug.print("Details: {s}\n", .{info.details.?});
+ std.debug.print("Suggestion: {s}\n", .{info.suggestion.?});
+ return;
 };
 ```
 
@@ -359,14 +358,14 @@ Add update checking to your build process:
 const updater = @import("updater");
 
 pub fn build(b: *std.Build) void {
-    // ... your build setup ...
+ // ... your build setup ...
 
-    updater.build_integration.addUpdateCheck(b, .{
-        .owner = "muhammad-fiaz",
-        .repo = "updater.zig",
-        .current_version = "0.1.0",
-        .provider = .github,
-    });
+ updater.build_integration.addUpdateCheck(b, .{
+ .owner = "muhammad-fiaz",
+ .repo = "updater.zig",
+ .current_version = "0.1.0",
+ .provider = .github,
+ });
 }
 ```
 
@@ -487,3 +486,7 @@ Copyright (c) 2025 Muhammad Fiaz
 - **Repository**: https://github.com/muhammad-fiaz/updater.zig
 - **Issues**: https://github.com/muhammad-fiaz/updater.zig/issues
 - **Releases**: https://github.com/muhammad-fiaz/updater.zig/releases
+
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).

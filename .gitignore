@@ -4,7 +4,6 @@ zig-cache/
 .zig-cache/
 
 # IDE
-.vscode/
 .idea/
 
 # OS
@@ -30,3 +29,4 @@ coverage/
 *~
 *.swp
 *.swo
+config.bat
